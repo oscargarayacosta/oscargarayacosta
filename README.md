@@ -1,4 +1,4 @@
-<p align="center"><img src="banner.svg" alt="Oscar Garay · Cyb3rPendragon · Especialista en ciberseguridad" width="100%"></p>
+<p align="center"><img src="banner.svg" alt="Oscar Garay · Cyb3rPendragon · DFIR, respuesta a incidentes, Radagora Labs" width="100%"></p>
 
 Especialista en ciberseguridad. Trabajo en respuesta a incidentes y análisis forense digital (DFIR).
 
