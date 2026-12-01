@@ -2,7 +2,7 @@
 
 Especialista en ciberseguridad. Trabajo en respuesta a incidentes y análisis forense digital (DFIR).
 
-Fundador de **[Radagora Labs](https://github.com/Radagora-labs)**, donde desarrollo herramientas en español para investigar incidentes. La primera disponible es **[Navestigio](https://github.com/Radagora-labs/navestigio)**, para el análisis forense de navegadores.
+Fundador de **[Radagora Labs](https://github.com/Radagora-labs)**, donde desarrollo herramientas en español para investigar incidentes. La primera disponible es **[Navestigio](https://navestigio.com)**, para el análisis forense de navegadores.
 
 *Cybersecurity specialist working in incident response and digital forensics. Founder of Radagora Labs.*
 
